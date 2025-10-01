@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*override.tf
+terraform.tfvars
+.terraform.lock.hcl
+
+# AWS/Secrets
+*.pem
+*.key
+*.crt
+*.creds
+*.csv
+
+# Data / Big artifacts
+*.parquet
+*.csv.gz
+*.json.gz
+*.zip
+*.tar.gz
+
+# Notebooks metadata cache
+*.DS_Store
